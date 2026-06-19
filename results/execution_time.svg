@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700">Waktu Eksekusi per Hash</text>
+<line x1="95" y1="420" x2="745" y2="420" stroke="#111827" stroke-width="1.5"/>
+<line x1="95" y1="70" x2="95" y2="420" stroke="#111827" stroke-width="1.5"/>
+<text x="24" y="245.0" transform="rotate(-90 24 245.0)" text-anchor="middle" font-family="Arial, sans-serif" font-size="13">Nanodetik per hash</text>
+<text x="420.0" y="476" text-anchor="middle" font-family="Arial, sans-serif" font-size="13">Ukuran file (byte, skala log2)</text>
+<line x1="90" y1="420.0" x2="745" y2="420.0" stroke="#e5e7eb"/>
+<text x="83" y="424.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#374151">0.0</text>
+<line x1="90" y1="350.0" x2="745" y2="350.0" stroke="#e5e7eb"/>
+<text x="83" y="354.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#374151">2698688.7</text>
+<line x1="90" y1="280.0" x2="745" y2="280.0" stroke="#e5e7eb"/>
+<text x="83" y="284.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#374151">5397377.4</text>
+<line x1="90" y1="210.0" x2="745" y2="210.0" stroke="#e5e7eb"/>
+<text x="83" y="214.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#374151">8096066.1</text>
+<line x1="90" y1="140.0" x2="745" y2="140.0" stroke="#e5e7eb"/>
+<text x="83" y="144.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#374151">10794754.8</text>
+<line x1="90" y1="70.0" x2="745" y2="70.0" stroke="#e5e7eb"/>
+<text x="83" y="74.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#374151">13493443.5</text>
+<line x1="95.0" y1="420" x2="95.0" y2="425" stroke="#111827"/>
+<text x="95.0" y="442" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">1024</text>
+<line x1="419.2" y1="420" x2="419.2" y2="425" stroke="#111827"/>
+<text x="419.2" y="442" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">102400</text>
+<line x1="582.9" y1="420" x2="582.9" y2="425" stroke="#111827"/>
+<text x="582.9" y="442" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">1048576</text>
+<line x1="745.0" y1="420" x2="745.0" y2="425" stroke="#111827"/>
+<text x="745.0" y="442" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#374151">10485760</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="95.0,420.0 419.2,417.1 582.9,390.1 745.0,115.7"/>
+<circle cx="95.0" cy="420.0" r="4" fill="#2563eb"/>
+<circle cx="419.2" cy="417.1" r="4" fill="#2563eb"/>
+<circle cx="582.9" cy="390.1" r="4" fill="#2563eb"/>
+<circle cx="745.0" cy="115.7" r="4" fill="#2563eb"/>
+<rect x="775" y="58" width="14" height="14" fill="#2563eb"/>
+<text x="797" y="70" font-family="Arial, sans-serif" font-size="13" fill="#111827">MD5</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.5" points="95.0,420.0 419.2,419.2 582.9,411.9 745.0,338.3"/>
+<circle cx="95.0" cy="420.0" r="4" fill="#dc2626"/>
+<circle cx="419.2" cy="419.2" r="4" fill="#dc2626"/>
+<circle cx="582.9" cy="411.9" r="4" fill="#dc2626"/>
+<circle cx="745.0" cy="338.3" r="4" fill="#dc2626"/>
+<rect x="775" y="84" width="14" height="14" fill="#dc2626"/>
+<text x="797" y="96" font-family="Arial, sans-serif" font-size="13" fill="#111827">SHA-256</text>
+</svg>

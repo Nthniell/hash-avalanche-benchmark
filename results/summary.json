@@ -1,0 +1,202 @@
+{
+  "metadata": {
+    "generated_at": "2026-06-19T12:58:12.570213+00:00",
+    "python": "3.9.6",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "processor": "arm",
+    "cwd": "/Users/nathaniel/Documents/Github/Kripto/makalah/hash-avalanche-benchmark"
+  },
+  "config": {
+    "seed": 4020,
+    "samples": 5,
+    "file_sizes": [
+      1024,
+      102400,
+      1048576,
+      10485760
+    ],
+    "flips_per_sample": 8,
+    "timing_runs": 5,
+    "target_seconds": 0.05
+  },
+  "avalanche_summary": [
+    {
+      "algorithm": "md5",
+      "message_size_bytes": 1024,
+      "trials": 40,
+      "digest_bits": 128,
+      "mean_percent": 50.15625,
+      "median_percent": 51.171875,
+      "stdev_percent": 4.239399251027836,
+      "min_percent": 39.0625,
+      "max_percent": 57.03125,
+      "mean_changed_bits": 64.2
+    },
+    {
+      "algorithm": "sha256",
+      "message_size_bytes": 1024,
+      "trials": 40,
+      "digest_bits": 256,
+      "mean_percent": 49.2578125,
+      "median_percent": 48.6328125,
+      "stdev_percent": 2.613365164682188,
+      "min_percent": 44.140625,
+      "max_percent": 55.078125,
+      "mean_changed_bits": 126.1
+    },
+    {
+      "algorithm": "md5",
+      "message_size_bytes": 102400,
+      "trials": 40,
+      "digest_bits": 128,
+      "mean_percent": 49.82421875,
+      "median_percent": 49.21875,
+      "stdev_percent": 4.491381790899834,
+      "min_percent": 39.84375,
+      "max_percent": 57.8125,
+      "mean_changed_bits": 63.775
+    },
+    {
+      "algorithm": "sha256",
+      "message_size_bytes": 102400,
+      "trials": 40,
+      "digest_bits": 256,
+      "mean_percent": 50.83984375,
+      "median_percent": 50.390625,
+      "stdev_percent": 3.5654082926179593,
+      "min_percent": 42.578125,
+      "max_percent": 61.328125,
+      "mean_changed_bits": 130.15
+    },
+    {
+      "algorithm": "md5",
+      "message_size_bytes": 1048576,
+      "trials": 40,
+      "digest_bits": 128,
+      "mean_percent": 49.82421875,
+      "median_percent": 50.0,
+      "stdev_percent": 4.074837574310321,
+      "min_percent": 35.9375,
+      "max_percent": 55.46875,
+      "mean_changed_bits": 63.775
+    },
+    {
+      "algorithm": "sha256",
+      "message_size_bytes": 1048576,
+      "trials": 40,
+      "digest_bits": 256,
+      "mean_percent": 50.107421875,
+      "median_percent": 50.78125,
+      "stdev_percent": 3.07449611903602,
+      "min_percent": 43.359375,
+      "max_percent": 55.859375,
+      "mean_changed_bits": 128.275
+    },
+    {
+      "algorithm": "md5",
+      "message_size_bytes": 10485760,
+      "trials": 40,
+      "digest_bits": 128,
+      "mean_percent": 50.078125,
+      "median_percent": 49.609375,
+      "stdev_percent": 3.7396357845760932,
+      "min_percent": 41.40625,
+      "max_percent": 60.9375,
+      "mean_changed_bits": 64.1
+    },
+    {
+      "algorithm": "sha256",
+      "message_size_bytes": 10485760,
+      "trials": 40,
+      "digest_bits": 256,
+      "mean_percent": 50.380859375,
+      "median_percent": 50.1953125,
+      "stdev_percent": 3.3374868093933494,
+      "min_percent": 43.75,
+      "max_percent": 58.203125,
+      "mean_changed_bits": 128.975
+    }
+  ],
+  "timing_summary": [
+    {
+      "algorithm": "md5",
+      "message_size_bytes": 1024,
+      "iterations": 35044,
+      "runs": 5,
+      "mean_ns_per_hash": 1433.8992809040064,
+      "median_ns_per_hash": 1434.1851101472434,
+      "stdev_ns_per_hash": 13.49662309657448,
+      "mean_mb_per_second": 681.101915457508
+    },
+    {
+      "algorithm": "sha256",
+      "message_size_bytes": 1024,
+      "iterations": 92279,
+      "runs": 5,
+      "mean_ns_per_hash": 551.1113926245408,
+      "median_ns_per_hash": 551.3050098072151,
+      "stdev_ns_per_hash": 2.2910088820532684,
+      "mean_mb_per_second": 1772.0120836323301
+    },
+    {
+      "algorithm": "md5",
+      "message_size_bytes": 102400,
+      "iterations": 438,
+      "runs": 5,
+      "mean_ns_per_hash": 113469.25388127854,
+      "median_ns_per_hash": 113280.72602739726,
+      "stdev_ns_per_hash": 1095.6450637214614,
+      "mean_mb_per_second": 860.7043081200197
+    },
+    {
+      "algorithm": "sha256",
+      "message_size_bytes": 102400,
+      "iterations": 1628,
+      "runs": 5,
+      "mean_ns_per_hash": 30838.293366093363,
+      "median_ns_per_hash": 30845.592751842752,
+      "stdev_ns_per_hash": 132.42369833587796,
+      "mean_mb_per_second": 3166.767137172591
+    },
+    {
+      "algorithm": "md5",
+      "message_size_bytes": 1048576,
+      "iterations": 43,
+      "runs": 5,
+      "mean_ns_per_hash": 1154326.558139535,
+      "median_ns_per_hash": 1154341.0930232557,
+      "stdev_ns_per_hash": 7464.8234590653665,
+      "mean_mb_per_second": 866.334935264751
+    },
+    {
+      "algorithm": "sha256",
+      "message_size_bytes": 1048576,
+      "iterations": 160,
+      "runs": 5,
+      "mean_ns_per_hash": 311828.90750000003,
+      "median_ns_per_hash": 311448.4375,
+      "stdev_ns_per_hash": 1510.1424266141673,
+      "mean_mb_per_second": 3206.946954546125
+    },
+    {
+      "algorithm": "md5",
+      "message_size_bytes": 10485760,
+      "iterations": 4,
+      "runs": 5,
+      "mean_ns_per_hash": 11733429.15,
+      "median_ns_per_hash": 11709677.0,
+      "stdev_ns_per_hash": 113552.0376059199,
+      "mean_mb_per_second": 852.3295194866553
+    },
+    {
+      "algorithm": "sha256",
+      "message_size_bytes": 10485760,
+      "iterations": 15,
+      "runs": 5,
+      "mean_ns_per_hash": 3148829.986666667,
+      "median_ns_per_hash": 3149966.6666666665,
+      "stdev_ns_per_hash": 13762.832965910471,
+      "mean_mb_per_second": 3175.831331120018
+    }
+  ]
+}
