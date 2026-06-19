@@ -1,10 +1,9 @@
 {
   "metadata": {
-    "generated_at": "2026-06-19T12:58:12.570213+00:00",
+    "generated_at": "2026-06-19T16:13:24.698995+00:00",
     "python": "3.9.6",
     "platform": "macOS-26.4.1-arm64-arm-64bit",
-    "processor": "arm",
-    "cwd": "/Users/nathaniel/Documents/Github/Kripto/makalah/hash-avalanche-benchmark"
+    "processor": "arm"
   },
   "config": {
     "seed": 4020,
@@ -121,82 +120,82 @@
     {
       "algorithm": "md5",
       "message_size_bytes": 1024,
-      "iterations": 35044,
+      "iterations": 36599,
       "runs": 5,
-      "mean_ns_per_hash": 1433.8992809040064,
-      "median_ns_per_hash": 1434.1851101472434,
-      "stdev_ns_per_hash": 13.49662309657448,
-      "mean_mb_per_second": 681.101915457508
+      "mean_ns_per_hash": 1360.5431022705538,
+      "median_ns_per_hash": 1360.6405639498346,
+      "stdev_ns_per_hash": 4.526203021815993,
+      "mean_mb_per_second": 717.7803839370348
     },
     {
       "algorithm": "sha256",
       "message_size_bytes": 1024,
-      "iterations": 92279,
+      "iterations": 101328,
       "runs": 5,
-      "mean_ns_per_hash": 551.1113926245408,
-      "median_ns_per_hash": 551.3050098072151,
-      "stdev_ns_per_hash": 2.2910088820532684,
-      "mean_mb_per_second": 1772.0120836323301
+      "mean_ns_per_hash": 493.8807634612348,
+      "median_ns_per_hash": 494.34056726669826,
+      "stdev_ns_per_hash": 2.0561587164547515,
+      "mean_mb_per_second": 1977.351905706846
     },
     {
       "algorithm": "md5",
       "message_size_bytes": 102400,
-      "iterations": 438,
+      "iterations": 445,
       "runs": 5,
-      "mean_ns_per_hash": 113469.25388127854,
-      "median_ns_per_hash": 113280.72602739726,
-      "stdev_ns_per_hash": 1095.6450637214614,
-      "mean_mb_per_second": 860.7043081200197
+      "mean_ns_per_hash": 112891.25438202247,
+      "median_ns_per_hash": 112894.94382022473,
+      "stdev_ns_per_hash": 178.90664750125077,
+      "mean_mb_per_second": 865.0488177849356
     },
     {
       "algorithm": "sha256",
       "message_size_bytes": 102400,
-      "iterations": 1628,
+      "iterations": 1636,
       "runs": 5,
-      "mean_ns_per_hash": 30838.293366093363,
-      "median_ns_per_hash": 30845.592751842752,
-      "stdev_ns_per_hash": 132.42369833587796,
-      "mean_mb_per_second": 3166.767137172591
+      "mean_ns_per_hash": 30898.365036674815,
+      "median_ns_per_hash": 30725.499388753055,
+      "stdev_ns_per_hash": 320.72973330030317,
+      "mean_mb_per_second": 3160.8328521278227
     },
     {
       "algorithm": "md5",
       "message_size_bytes": 1048576,
       "iterations": 43,
       "runs": 5,
-      "mean_ns_per_hash": 1154326.558139535,
-      "median_ns_per_hash": 1154341.0930232557,
-      "stdev_ns_per_hash": 7464.8234590653665,
-      "mean_mb_per_second": 866.334935264751
+      "mean_ns_per_hash": 1152775.7720930232,
+      "median_ns_per_hash": 1152023.2558139535,
+      "stdev_ns_per_hash": 2951.1178368302412,
+      "mean_mb_per_second": 867.4759350106284
     },
     {
       "algorithm": "sha256",
       "message_size_bytes": 1048576,
       "iterations": 160,
       "runs": 5,
-      "mean_ns_per_hash": 311828.90750000003,
-      "median_ns_per_hash": 311448.4375,
-      "stdev_ns_per_hash": 1510.1424266141673,
-      "mean_mb_per_second": 3206.946954546125
+      "mean_ns_per_hash": 312247.5525,
+      "median_ns_per_hash": 312466.14375,
+      "stdev_ns_per_hash": 349.3965296809906,
+      "mean_mb_per_second": 3202.5903619534456
     },
     {
       "algorithm": "md5",
       "message_size_bytes": 10485760,
       "iterations": 4,
       "runs": 5,
-      "mean_ns_per_hash": 11733429.15,
-      "median_ns_per_hash": 11709677.0,
-      "stdev_ns_per_hash": 113552.0376059199,
-      "mean_mb_per_second": 852.3295194866553
+      "mean_ns_per_hash": 11501729.2,
+      "median_ns_per_hash": 11513593.75,
+      "stdev_ns_per_hash": 32512.950117703098,
+      "mean_mb_per_second": 869.4400602793214
     },
     {
       "algorithm": "sha256",
       "message_size_bytes": 10485760,
-      "iterations": 15,
+      "iterations": 16,
       "runs": 5,
-      "mean_ns_per_hash": 3148829.986666667,
-      "median_ns_per_hash": 3149966.6666666665,
-      "stdev_ns_per_hash": 13762.832965910471,
-      "mean_mb_per_second": 3175.831331120018
+      "mean_ns_per_hash": 3282496.3625,
+      "median_ns_per_hash": 3138023.4375,
+      "stdev_ns_per_hash": 259162.3452742124,
+      "mean_mb_per_second": 3060.595998262288
     }
   ]
 }

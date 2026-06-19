@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Benchmark avalanche effect dan waktu eksekusi MD5 vs SHA-256.
+"""Benchmark the avalanche effect and execution time of MD5 vs SHA-256.
 
-Program ini dibuat untuk mendukung makalah:
-"Analisis Perbandingan Avalanche Effect dan Waktu Eksekusi pada Algoritma MD5
-dan SHA-256 Berdasarkan Variasi Ukuran File Input".
+This program supports the paper:
+"Comparative Analysis of the Avalanche Effect and Execution Time of MD5 and
+SHA-256 Based on Input File Size Variations".
 
-Semua komponen memakai Python standard library supaya mudah dijalankan ulang
-tanpa instalasi paket tambahan. Output utama disimpan di folder results/.
+All components use the Python standard library, so the experiment can be
+rerun without installing extra packages. Main outputs are saved in results/.
 """
 
 from __future__ import annotations
@@ -16,7 +16,6 @@ import csv
 import hashlib
 import json
 import math
-import os
 import platform
 import random
 import statistics
@@ -373,7 +372,7 @@ def svg_line_chart(path: Path, title: str, series: dict[str, list[tuple[int, flo
         f'<line x1="{margin_left}" y1="{margin_top + plot_height}" x2="{width - margin_right}" y2="{margin_top + plot_height}" stroke="#111827" stroke-width="1.5"/>',
         f'<line x1="{margin_left}" y1="{margin_top}" x2="{margin_left}" y2="{margin_top + plot_height}" stroke="#111827" stroke-width="1.5"/>',
         f'<text x="24" y="{margin_top + plot_height / 2}" transform="rotate(-90 24 {margin_top + plot_height / 2})" text-anchor="middle" font-family="Arial, sans-serif" font-size="13">{y_label}</text>',
-        f'<text x="{margin_left + plot_width / 2}" y="{height - 24}" text-anchor="middle" font-family="Arial, sans-serif" font-size="13">Ukuran file (byte, skala log2)</text>',
+        f'<text x="{margin_left + plot_width / 2}" y="{height - 24}" text-anchor="middle" font-family="Arial, sans-serif" font-size="13">File size (bytes, log2 scale)</text>',
     ]
 
     for tick in range(6):
@@ -411,7 +410,7 @@ def svg_line_chart(path: Path, title: str, series: dict[str, list[tuple[int, flo
 def create_charts(output_dir: Path, avalanche: list[AvalancheSummary], timing: list[TimingSummary]) -> None:
     svg_bar_chart(
         output_dir / "avalanche_mean.svg",
-        "Rata-rata Avalanche Effect per Ukuran File",
+        "Average Avalanche Effect by File Size",
         [f"{format_size(summary.message_size_bytes)} {format_algorithm(summary.algorithm)}" for summary in avalanche],
         [summary.mean_percent for summary in avalanche],
         "%",
@@ -423,8 +422,8 @@ def create_charts(output_dir: Path, avalanche: list[AvalancheSummary], timing: l
         timing_series[summary.algorithm].append((summary.message_size_bytes, summary.mean_ns_per_hash))
         throughput_series[summary.algorithm].append((summary.message_size_bytes, summary.mean_mb_per_second))
 
-    svg_line_chart(output_dir / "execution_time.svg", "Waktu Eksekusi per Hash", timing_series, "Nanodetik per hash")
-    svg_line_chart(output_dir / "throughput.svg", "Throughput Hashing", throughput_series, "MB per detik")
+    svg_line_chart(output_dir / "execution_time.svg", "Execution Time per Hash", timing_series, "Nanoseconds per hash")
+    svg_line_chart(output_dir / "throughput.svg", "Hashing Throughput", throughput_series, "MB per second")
 
 
 def parse_sizes(value: str) -> tuple[int, ...]:
@@ -439,17 +438,17 @@ def parse_sizes(value: str) -> tuple[int, ...]:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Benchmark avalanche effect dan waktu eksekusi MD5 vs SHA-256.",
+        description="Benchmark the avalanche effect and execution time of MD5 vs SHA-256.",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
-    parser.add_argument("--output-dir", type=Path, default=Path("results"), help="Folder output eksperimen")
-    parser.add_argument("--seed", type=int, default=4020, help="Seed deterministik untuk file uji")
-    parser.add_argument("--samples", type=int, default=5, help="Jumlah sampel file per ukuran untuk uji avalanche")
-    parser.add_argument("--file-sizes", type=parse_sizes, default=DEFAULT_FILE_SIZES, help="Ukuran file input, dipisah koma")
-    parser.add_argument("--flips-per-sample", type=int, default=8, help="Jumlah posisi bit yang dibalik per sampel")
-    parser.add_argument("--timing-runs", type=int, default=5, help="Jumlah run benchmark untuk setiap ukuran")
-    parser.add_argument("--target-seconds", type=float, default=0.05, help="Target durasi kalibrasi per run benchmark")
-    parser.add_argument("--self-test", action="store_true", help="Jalankan validasi fungsi dasar lalu keluar")
+    parser.add_argument("--output-dir", type=Path, default=Path("results"), help="Experiment output folder")
+    parser.add_argument("--seed", type=int, default=4020, help="Deterministic seed for test files")
+    parser.add_argument("--samples", type=int, default=5, help="Number of file samples per size for the avalanche test")
+    parser.add_argument("--file-sizes", type=parse_sizes, default=DEFAULT_FILE_SIZES, help="Comma-separated input file sizes")
+    parser.add_argument("--flips-per-sample", type=int, default=8, help="Number of bit positions flipped per sample")
+    parser.add_argument("--timing-runs", type=int, default=5, help="Number of benchmark runs for each size")
+    parser.add_argument("--target-seconds", type=float, default=0.05, help="Target calibration duration per benchmark run")
+    parser.add_argument("--self-test", action="store_true", help="Run basic validation and exit")
     return parser
 
 
@@ -514,7 +513,6 @@ def main() -> None:
         "python": platform.python_version(),
         "platform": platform.platform(),
         "processor": platform.processor(),
-        "cwd": os.getcwd(),
     }
 
     write_csv(output_dir / "avalanche_raw.csv", avalanche_rows)
@@ -535,9 +533,9 @@ def main() -> None:
     print(
         textwrap.dedent(
             f"""
-            Eksperimen selesai.
+            Experiment complete.
             Output: {output_dir.resolve()}
-            File utama:
+            Main files:
             - {output_dir / "avalanche_summary.csv"}
             - {output_dir / "timing_summary.csv"}
             - {output_dir / "avalanche_mean.svg"}

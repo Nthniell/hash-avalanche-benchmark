@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="410.0" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700">Rata-rata Avalanche Effect per Ukuran File</text>
+<text x="410.0" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700">Average Avalanche Effect by File Size</text>
 <line x1="90" y1="370" x2="780" y2="370" stroke="#111827" stroke-width="1.5"/>
 <line x1="90" y1="70" x2="90" y2="370" stroke="#111827" stroke-width="1.5"/>
 <line x1="85" y1="370.0" x2="780" y2="370.0" stroke="#e5e7eb"/>
